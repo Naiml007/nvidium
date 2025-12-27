@@ -1,0 +1,19 @@
+{
+  "quality": {
+    "cloud_quality": "FASTEST",
+    "weather_quality": "FASTEST",
+    "leaves_quality": "FASTEST",
+    "graphics_mode": "FASTEST",
+    "particle_quality": "MINIMAL"
+  },
+  "advanced": {
+    "use_entity_culling": true,
+    "use_particle_culling": true,
+    "animate_only_visible_textures": true,
+    "allow_direct_memory_access": true,
+    "chunk_renderer_multithreading_mode": "PARALLEL"
+  },
+  "notifications": {
+    "has_seen_donation_button": true
+  }
+}
